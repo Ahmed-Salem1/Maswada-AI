@@ -6,6 +6,7 @@ import { NotFoundPage } from "@/app/pages/NotFoundPage"
 import NoteDetailPage from "@/app/pages/NoteDetailPage"
 import SignUp from "@/app/pages/SignUp.tsx"
 import SignIn from "@/app/pages/SignIn.tsx"
+import ProtectedRoute from "@/components/common/ProtectedRoute"
 
 export default function App() {
   return (
@@ -13,7 +14,7 @@ export default function App() {
     <Routes>
       <Route path="/Sign_up" element={<SignUp />} />
       <Route path="/Sign_In" element={<SignIn />} />
-      <Route element={<AppLayout />}>
+      <Route element={<ProtectedRoute><AppLayout /></ProtectedRoute>}>
         <Route path="/" element={<HomePage />} />
         <Route path="/notes/:id" element={<NoteDetailPage />} />
         <Route path="*" element={<NotFoundPage />} />

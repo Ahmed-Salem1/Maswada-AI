@@ -1,8 +1,8 @@
 import { SignIn as ClerkSignIn } from "@clerk/react"
 
-export default function SignUp() {
+export default function SignIn() {
   return (
-    <div>
+    <div className="flex items-center justify-center h-screen">
       <ClerkSignIn />
     </div>
   )

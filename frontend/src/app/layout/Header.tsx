@@ -1,3 +1,4 @@
+import { UserButton } from "@clerk/react"
 import { Link } from "react-router-dom"
 
 
@@ -23,6 +24,8 @@ export function Header() {
             aria-label="Primary"
             className="hidden items-center gap-4 text-xs font-medium text-muted-foreground sm:flex"
           >
+            
+           <UserButton />    
           </nav>
 
         </div>
