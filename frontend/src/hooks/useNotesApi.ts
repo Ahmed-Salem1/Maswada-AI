@@ -2,7 +2,7 @@ import type { Note, CreateNoteDTO, UpdateNoteDTO } from "@/types"
 import { useAuth } from "@clerk/react"
 import { useCallback } from "react"
 
-const APIBaseUrl = import.meta.env.VITE_API_BASE_URL || "http://localhost:3001"
+const APIBaseUrl = import.meta.env.VITE_API_BASE_URL ?? ""
 
 export default function useNotesApi() {
     const { getToken } = useAuth()
