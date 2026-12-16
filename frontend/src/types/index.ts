@@ -18,3 +18,22 @@ export type UpdateNoteDTO = {
 }
 
 export type AutoSaveStatus = "saved" | "unsaved" | "saving" | "initial"
+
+export type CreateTranslateDTO = {
+    noteId?: string;
+    text?: string;
+}
+export type CreateTranslateResponseDTO = {
+    result: string;  
+}
+export type CreateSummarizeDTO = {
+    noteId?: string;
+    text?: string;
+}
+export type CreateRewriteDTO = {
+    noteId?: string;
+    text?: string;
+    mode: RewriteMode
+}
+
+export type RewriteMode = "formal" | "casual" | "comedy" 
